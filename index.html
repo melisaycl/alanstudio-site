@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ALAN · Formun karakterinden doğan yaşam parçaları</title>
-<meta name="description" content="ALAN: ceviz ve fırçalanmış paslanmaz çelikten, adlarını gökyüzünden alan üç parça. TRIGON, GNOMON, LUNATIO.">
-<meta name="theme-color" content="#F7F5F2">
+<title>ALAN · Yaşam parçaları</title>
+<meta name="description" content="ALAN: ceviz ve paslanmaz çelikten, adlarını gökyüzünden alan parçalar. TRIGON, GNOMON, LUNATIO.">
+<meta name="theme-color" content="#1C1A17">
 <link rel="canonical" href="https://alanstudio.tr/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ALAN">
-<meta property="og:title" content="ALAN · Formun karakterinden doğan yaşam parçaları">
-<meta property="og:description" content="Ceviz ve fırçalanmış paslanmaz çelik. TRIGON, GNOMON, LUNATIO.">
+<meta property="og:title" content="ALAN · Yaşam parçaları">
+<meta property="og:description" content="Ceviz ve paslanmaz çelik. TRIGON, GNOMON, LUNATIO.">
 <meta property="og:url" content="https://alanstudio.tr/">
 <meta property="og:image" content="https://alanstudio.tr/img/paylasim.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="preload" as="image" href="img/atmosfer/alan-03.jpg" imagesrcset="img/atmosfer/alan-03-720.jpg 720w, img/atmosfer/alan-03.jpg 1057w" imagesizes="100vw">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -31,15 +32,14 @@
   <a class="ust-logo" href="#giris" aria-label="ALAN, başa dön"><img src="img/logo.svg" alt="" class="svg-ink"><span class="ust-ad"><img src="img/yazi-alan.svg" alt="ALAN" class="svg-ink"></span></a>
 
   <div class="gunes" aria-hidden="true" title="Sayfa boyunca bir gün geçer">
-    <svg viewBox="0 0 64 34"><path class="gunes-yay" d="M4 30 A28 28 0 0 1 60 30"/><line class="gunes-ufuk" x1="0" y1="30" x2="64" y2="30"/><circle class="gunes-nokta" cx="4" cy="30" r="2.6"/></svg>
-    <span class="gunes-saat">06:00</span>
+    <svg viewBox="0 0 64 34"><path class="gunes-yay" d="M4 30 A28 28 0 0 1 60 30"/><line class="gunes-ufuk" x1="0" y1="30" x2="64" y2="30"/><circle class="gunes-nokta" cx="4" cy="30" r="3"/></svg>
+    <span class="gunes-saat">05:00</span>
   </div>
 
   <nav class="menu" aria-label="Ana menü">
     <button class="menu-dugme" aria-expanded="false" aria-controls="menu-liste">Menü</button>
     <ul id="menu-liste">
       <li><a href="#koleksiyon">Koleksiyon</a></li>
-      <li><a href="#malzeme">Malzeme</a></li>
       <li><a href="#hakkinda">Hakkında</a></li>
       <li><a href="#iletisim">İletişim</a></li>
     </ul>
@@ -48,168 +48,154 @@
 
 <main>
 
-<!-- ŞAFAK -->
-<section id="giris" class="giris" data-gok="#F2EDE6,#2E2A26,06:00">
-  <figure class="giris-foto" aria-hidden="true">
-    <img src="img/atmosfer/alan-03.jpg" srcset="img/atmosfer/alan-03-720.jpg 720w, img/atmosfer/alan-03.jpg 1057w" sizes="(max-width: 860px) 100vw, 50vw" alt="" width="1057" height="1488" fetchpriority="high">
-  </figure>
-  <div class="giris-ic">
-    <img class="giris-logo svg-ink golgeli" src="img/logo.svg" alt="ALAN logosu">
-    <h1 class="giris-ad"><img src="img/yazi-alan.svg" alt="ALAN" class="svg-ink"></h1>
-    <p class="giris-cumle">Formun karakterinden doğan yaşam parçaları.</p>
-  </div>
-  <div class="giris-alt">
-    <span>Ceviz · Fırçalanmış paslanmaz çelik</span>
-    <span class="kaydir" aria-hidden="true">Bir gün, üç parça<i></i></span>
+<!-- ŞAFAK ÖNCESİ: açılış. Kaydırdıkça güneş doğar, ALAN harflerinin içinden fotoğraf açılır. -->
+<section id="giris" class="acilis" data-gok="#1C1A17,#EBE2DC,06:00">
+  <div class="acilis-sahne">
+    <svg class="acilis-gok" viewBox="0 0 1000 520" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <path class="acilis-yay" d="M60 500 A440 440 0 0 1 940 500"/>
+      <line class="acilis-ufuk" x1="0" y1="500" x2="1000" y2="500"/>
+      <circle class="acilis-isik" cx="60" cy="500" r="90"/>
+      <circle class="acilis-gunes" cx="60" cy="500" r="9"/>
+    </svg>
+    <div class="acilis-foto" aria-hidden="true">
+      <img src="img/atmosfer/alan-03.jpg" srcset="img/atmosfer/alan-03-720.jpg 720w, img/atmosfer/alan-03.jpg 1057w" sizes="100vw" alt="" width="1057" height="1488" fetchpriority="high">
+    </div>
+    <div class="acilis-harf" aria-hidden="true">
+      <img src="img/atmosfer/alan-03.jpg" srcset="img/atmosfer/alan-03-720.jpg 720w, img/atmosfer/alan-03.jpg 1057w" sizes="100vw" alt="" width="1057" height="1488">
+    </div>
+    <h1 class="acilis-ad"><span class="gizli">ALAN</span></h1>
+    <p class="acilis-saat" aria-hidden="true">05:00</p>
+    <p class="acilis-cumle">Yaşam parçaları.</p>
+    <div class="acilis-alt">
+      <span>Ceviz · Paslanmaz çelik</span>
+      <span class="kaydir" aria-hidden="true">Güne başlayın<i></i></span>
+    </div>
   </div>
 </section>
 
-<!-- SABAH: sergi planı -->
+<!-- SABAH: koleksiyon dizini -->
 <section id="koleksiyon" class="plan" data-gok="#F7F5F2,#2E2A26,07:30">
-  <div class="baslik-satir belir">
-    <p class="ust-etiket">Sergi planı</p>
-    <p class="plan-giris">Üç parça, üç gök olayı. Sayfa ilerledikçe ışık sabahtan geceye döner; her parça kendi saatinde durur.</p>
-  </div>
+  <p class="ust-etiket belir">Koleksiyon</p>
   <ol class="plan-liste">
     <li class="belir"><a href="#trigon" data-onizleme="img/atmosfer/alan-06-720.jpg">
       <span class="no">01</span><span class="ad"><img src="img/yazi-trigon.svg" alt="TRIGON" class="svg-ink"></span>
-      <span class="saat">Sabah</span><span class="mlz">Ceviz</span></a></li>
+      <span class="saat">09:00</span><span class="mlz">Ceviz</span></a></li>
     <li class="belir"><a href="#gnomon" data-onizleme="img/atmosfer/alan-12-720.jpg">
       <span class="no">02</span><span class="ad"><img src="img/yazi-gnomon.svg" alt="GNOMON" class="svg-ink"></span>
-      <span class="saat">Öğle</span><span class="mlz">Paslanmaz çelik · Ceviz</span></a></li>
+      <span class="saat">12:30</span><span class="mlz">Paslanmaz çelik · Ceviz</span></a></li>
     <li class="belir"><a href="#lunatio" data-onizleme="img/atmosfer/alan-15-720.jpg">
       <span class="no">03</span><span class="ad"><img src="img/yazi-lunatio.svg" alt="LUNATIO" class="svg-ink"></span>
-      <span class="saat">Gece</span><span class="mlz">Paslanmaz çelik</span></a></li>
+      <span class="saat">21:30</span><span class="mlz">Paslanmaz çelik</span></a></li>
   </ol>
   <img class="plan-onizleme" alt="" aria-hidden="true">
 </section>
 
 <!-- SABAH: TRIGON -->
 <section id="trigon" class="eser" data-gok="#F7F5F2,#2E2A26,09:00" data-sema="trigon">
-  <div class="atmosfer">
-    <figure class="atm-buyuk belir"><img src="img/atmosfer/alan-06.jpg" srcset="img/atmosfer/alan-06-720.jpg 720w, img/atmosfer/alan-06.jpg 1122w" sizes="(max-width: 860px) 100vw, 56vw" alt="TRIGON, sabah ışığında bir odada" width="1122" height="1402" loading="lazy"></figure>
-    <figure class="atm-kucuk belir"><img src="img/atmosfer/alan-07.jpg" srcset="img/atmosfer/alan-07-720.jpg 720w, img/atmosfer/alan-07.jpg 1122w" sizes="(max-width: 860px) 60vw, 30vw" alt="TRIGON, ceviz levhalar ve raf, yakın plan" width="1122" height="1402" loading="lazy"><figcaption>09:00 · Sabah</figcaption></figure>
-  </div>
-  <figure class="eser-sahne belir">
-    <div class="cerceve golgeli">
-      <img src="img/trigon-1.jpg" alt="TRIGON, önden" width="1020" height="1080" data-gorunus="1">
-      <img src="img/trigon-2.jpg" alt="TRIGON, yandan" width="1020" height="1080" data-gorunus="2" loading="lazy">
-      <img src="img/trigon-3.jpg" alt="TRIGON, çapraz açıdan" width="1020" height="1080" data-gorunus="3" loading="lazy">
+  <div class="eser-kapak">
+    <h2 class="eser-ad belir"><img src="img/yazi-trigon.svg" alt="TRIGON" class="svg-ink"></h2>
+    <figure class="kapak-foto belir">
+      <img src="img/atmosfer/alan-06.jpg" srcset="img/atmosfer/alan-06-720.jpg 720w, img/atmosfer/alan-06.jpg 1122w" sizes="(max-width: 860px) 88vw, 40vw" alt="TRIGON, sabah ışığında bir odada" width="1122" height="1402" loading="lazy">
+    </figure>
+    <div class="kapak-not belir">
+      <p class="ust-etiket">01 · 09:00 · Sabah</p>
+      <p class="koken">Gökbilimde, iki gök cismi arasındaki 120 derecelik açıya trigon denir.</p>
+      <svg class="sema sema-trigon" viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="78" class="ince"/>
+        <g class="don"><line x1="100" y1="100" x2="100" y2="22"/><line x1="100" y1="100" x2="167.5" y2="139"/><line x1="100" y1="100" x2="32.5" y2="139"/>
+        <circle cx="100" cy="22" r="3.2" class="dolu"/><circle cx="167.5" cy="139" r="3.2" class="dolu"/><circle cx="32.5" cy="139" r="3.2" class="dolu"/></g>
+        <path d="M100 74 A26 26 0 0 1 122.5 113" class="ince"/><text x="128" y="86">120°</text>
+      </svg>
     </div>
-    <figcaption class="gorunusler" role="group" aria-label="Görünüş">
-      <button aria-pressed="true" data-git="1">Ön</button><button aria-pressed="false" data-git="2">Yan</button><button aria-pressed="false" data-git="3">Çapraz</button>
-    </figcaption>
-  </figure>
-  <article class="etiket belir">
-    <p class="ust-etiket">01 / 03 · Sabah</p>
-    <h2 class="eser-ad"><img src="img/yazi-trigon.svg" alt="TRIGON" class="svg-ink"></h2>
-    <p class="koken">Gökbilimde, iki gök cismi arasındaki 120 derecelik açıya trigon denir.</p>
-    <svg class="sema sema-trigon" viewBox="0 0 200 200" aria-hidden="true">
-      <circle cx="100" cy="100" r="78" class="ince"/>
-      <g class="don"><line x1="100" y1="100" x2="100" y2="22"/><line x1="100" y1="100" x2="167.5" y2="139"/><line x1="100" y1="100" x2="32.5" y2="139"/>
-      <circle cx="100" cy="22" r="3.2" class="dolu"/><circle cx="167.5" cy="139" r="3.2" class="dolu"/><circle cx="32.5" cy="139" r="3.2" class="dolu"/></g>
-      <path d="M100 74 A26 26 0 0 1 122.5 113" class="ince"/><text x="128" y="86">120°</text>
-    </svg>
-    <p class="metin">Üç ceviz levha merkezde aynı açıyla buluşur. Tabla üstlerinde, raf aralarında durur; hiçbir parça ötekiler olmadan ayakta kalmaz. Üç parça, tek denge.</p>
-    <dl class="olcu">
-      <div><dt>Yükseklik</dt><dd>60 cm</dd></div>
-      <div><dt>Tabla</dt><dd>Ø 42 cm</dd></div>
-      <div><dt>Alt raf</dt><dd>Ø 27 cm</dd></div>
-      <div><dt>Malzeme</dt><dd>Ceviz, ipeksi mat</dd></div>
-    </dl>
-    <a class="talep" href="https://www.instagram.com/alan.studio.tr/" target="_blank" rel="noopener">TRIGON için yazın <span aria-hidden="true">→</span></a>
-  </article>
+  </div>
+  <div class="eser-detay">
+    <article class="detay-metin">
+      <p class="metin">Üç ceviz levha merkezde aynı açıyla buluşur. Tabla üstlerinde, raf aralarında durur; hiçbir parça ötekiler olmadan ayakta kalmaz. Üç parça, tek denge.</p>
+      <dl class="olcu">
+        <div><dt>Yükseklik</dt><dd>60 cm</dd></div>
+        <div><dt>Tabla</dt><dd>Ø 42 cm</dd></div>
+        <div><dt>Alt raf</dt><dd>Ø 27 cm</dd></div>
+        <div><dt>Malzeme</dt><dd>Ceviz, ipeksi mat</dd></div>
+      </dl>
+      <a class="talep" href="https://www.instagram.com/alan.studio.tr/" target="_blank" rel="noopener">TRIGON için yazın <span aria-hidden="true">→</span></a>
+    </article>
+    <div class="detay-fotolar">
+      <figure class="df-1 belir"><img src="img/atmosfer/alan-07.jpg" srcset="img/atmosfer/alan-07-720.jpg 720w, img/atmosfer/alan-07.jpg 1122w" sizes="(max-width: 860px) 88vw, 44vw" alt="TRIGON, ceviz levhalar ve raf, yakın plan" width="1122" height="1402" loading="lazy"></figure>
+      <figure class="df-2 belir"><img src="img/atmosfer/alan-05.jpg" srcset="img/atmosfer/alan-05-720.jpg 720w, img/atmosfer/alan-05.jpg 1024w" sizes="(max-width: 860px) 70vw, 30vw" alt="Ceviz tabla, elle zımparalanırken" width="1024" height="1536" loading="lazy"><figcaption>Ceviz, elde</figcaption></figure>
+      <figure class="df-3 belir"><img src="img/atmosfer/alan-30.jpg" srcset="img/atmosfer/alan-30-720.jpg 720w, img/atmosfer/alan-30.jpg 1122w" sizes="(max-width: 860px) 88vw, 38vw" alt="TRIGON, yanından geçen biriyle" width="1122" height="1402" loading="lazy"></figure>
+    </div>
+  </div>
 </section>
 
 <!-- ÖĞLE: GNOMON -->
 <section id="gnomon" class="eser eser-ters" data-gok="#EFEAE3,#2E2A26,12:30" data-sema="gnomon">
-  <div class="atmosfer">
-    <figure class="atm-buyuk belir"><img src="img/atmosfer/alan-12.jpg" srcset="img/atmosfer/alan-12-720.jpg 720w, img/atmosfer/alan-12.jpg 1122w" sizes="(max-width: 860px) 100vw, 56vw" alt="GNOMON, perdenin önünde öğle ışığında" width="1122" height="1402" loading="lazy"></figure>
-    <figure class="atm-kucuk belir"><img src="img/atmosfer/alan-09.jpg" srcset="img/atmosfer/alan-09-720.jpg 720w, img/atmosfer/alan-09.jpg 1121w" sizes="(max-width: 860px) 60vw, 30vw" alt="GNOMON, çelik büküm ve ceviz üçgen, yakın plan" width="1121" height="1403" loading="lazy"><figcaption>12:30 · Öğle</figcaption></figure>
+  <div class="eser-kapak">
+    <h2 class="eser-ad belir"><img src="img/yazi-gnomon.svg" alt="GNOMON" class="svg-ink"></h2>
+    <figure class="kapak-foto belir">
+      <img src="img/atmosfer/alan-12.jpg" srcset="img/atmosfer/alan-12-720.jpg 720w, img/atmosfer/alan-12.jpg 1122w" sizes="(max-width: 860px) 88vw, 40vw" alt="GNOMON, perdenin önünde öğle ışığında" width="1122" height="1402" loading="lazy">
+    </figure>
+    <div class="kapak-not belir">
+      <p class="ust-etiket">02 · 12:30 · Öğle</p>
+      <p class="koken">Güneş saatinde, gölgesiyle zamanı gösteren çubuğa gnomon denir.</p>
+      <svg class="sema sema-gnomon" viewBox="0 0 200 200" aria-hidden="true">
+        <path d="M22 150 A78 78 0 0 1 178 150" class="ince kesik"/>
+        <line x1="10" y1="150" x2="190" y2="150" class="ince"/>
+        <path d="M100 150 L100 78 L112 150 Z" class="dolu"/>
+        <line class="golge-cizgi" x1="100" y1="150" x2="40" y2="150"/>
+        <circle class="sema-gunes dolu" cx="100" cy="72" r="5"/>
+      </svg>
+    </div>
   </div>
-  <figure class="eser-sahne belir">
-    <div class="cerceve golgeli">
-      <img src="img/gnomon-1.jpg" alt="GNOMON, önden" width="1020" height="1080" data-gorunus="1" loading="lazy">
-      <img src="img/gnomon-2.jpg" alt="GNOMON, yandan" width="1020" height="1080" data-gorunus="2" loading="lazy">
-      <img src="img/gnomon-3.jpg" alt="GNOMON, çapraz açıdan" width="1020" height="1080" data-gorunus="3" loading="lazy">
-    </div>
-    <figcaption class="gorunusler" role="group" aria-label="Görünüş">
-      <button aria-pressed="true" data-git="1">Ön</button><button aria-pressed="false" data-git="2">Yan</button><button aria-pressed="false" data-git="3">Çapraz</button>
-    </figcaption>
-  </figure>
-  <article class="etiket belir">
-    <p class="ust-etiket">02 / 03 · Öğle</p>
-    <h2 class="eser-ad"><img src="img/yazi-gnomon.svg" alt="GNOMON" class="svg-ink"></h2>
-    <p class="koken">Güneş saatinde, gölgesiyle zamanı gösteren çubuğa gnomon denir.</p>
-    <svg class="sema sema-gnomon" viewBox="0 0 200 200" aria-hidden="true">
-      <path d="M22 150 A78 78 0 0 1 178 150" class="ince kesik"/>
-      <line x1="10" y1="150" x2="190" y2="150" class="ince"/>
-      <path d="M100 150 L100 78 L112 150 Z" class="dolu"/>
-      <line class="golge-cizgi" x1="100" y1="150" x2="40" y2="150"/>
-      <circle class="sema-gunes dolu" cx="100" cy="72" r="5"/>
-    </svg>
-    <p class="metin">Tek bir çelik levha iki kez bükülür; tabla, eğim ve taban aynı yüzeyden doğar. Eğimin iki yanında duran ceviz üçgenler, çeliğin üzerine düşen gölgeyle birlikte okunur.</p>
-    <dl class="olcu">
-      <div><dt>Yükseklik</dt><dd>55 cm</dd></div>
-      <div><dt>Tabla</dt><dd>38 × 32 cm</dd></div>
-      <div><dt>Gövde</dt><dd>6 mm, tek parça</dd></div>
-      <div><dt>Malzeme</dt><dd>Fırçalanmış paslanmaz çelik, ceviz</dd></div>
-    </dl>
-    <a class="talep" href="https://www.instagram.com/alan.studio.tr/" target="_blank" rel="noopener">GNOMON için yazın <span aria-hidden="true">→</span></a>
-  </article>
-</section>
-
-<!-- İKİNDİ: malzeme -->
-<section id="malzeme" class="malzeme" data-gok="#E6DCD2,#2E2A26,16:30">
-  <p class="ust-etiket belir">Malzeme</p>
-  <p class="buyuk-cumle belir">İki malzeme. <em>Ceviz</em> ve <em>paslanmaz çelik</em>; başka bir şey yok.</p>
-  <div class="malzeme-ikili">
-    <div class="malzeme-kart belir">
-      <div class="numune numune-ceviz"><img src="img/atmosfer/alan-05.jpg" srcset="img/atmosfer/alan-05-720.jpg 720w, img/atmosfer/alan-05.jpg 1024w" sizes="(max-width: 860px) 100vw, 45vw" alt="Ceviz tabla, elle zımparalanırken" width="1024" height="1536" loading="lazy"></div>
-      <h3>Ceviz</h3>
-      <p>Damar her levhada başka bir yöne akar. İpeksi mat bitiş, ahşabın rengini parlatmadan korur.</p>
-    </div>
-    <div class="malzeme-kart belir">
-      <div class="numune numune-celik"><img src="img/atmosfer/alan-10.jpg" srcset="img/atmosfer/alan-10-720.jpg 720w, img/atmosfer/alan-10.jpg 1086w" sizes="(max-width: 860px) 100vw, 45vw" alt="Fırçalanmış paslanmaz çelik, GNOMON üzerinde" width="1086" height="1448" loading="lazy"></div>
-      <h3>Fırçalanmış paslanmaz çelik</h3>
-      <p>İnce çizgili yüzey ışığı tek noktada toplamaz, boyunca yayar. Günün rengi çeliğin üzerinde değişir.</p>
+  <div class="eser-detay">
+    <article class="detay-metin">
+      <p class="metin">Tek bir çelik levha iki kez bükülür; tabla, eğim ve taban aynı yüzeyden doğar. Eğimin iki yanında duran ceviz üçgenler, çeliğin üzerine düşen gölgeyle birlikte okunur.</p>
+      <dl class="olcu">
+        <div><dt>Yükseklik</dt><dd>55 cm</dd></div>
+        <div><dt>Tabla</dt><dd>38 × 32 cm</dd></div>
+        <div><dt>Gövde</dt><dd>6 mm, tek parça</dd></div>
+        <div><dt>Malzeme</dt><dd>Paslanmaz çelik, ceviz</dd></div>
+      </dl>
+      <a class="talep" href="https://www.instagram.com/alan.studio.tr/" target="_blank" rel="noopener">GNOMON için yazın <span aria-hidden="true">→</span></a>
+    </article>
+    <div class="detay-fotolar">
+      <figure class="df-1 belir"><img src="img/atmosfer/alan-09.jpg" srcset="img/atmosfer/alan-09-720.jpg 720w, img/atmosfer/alan-09.jpg 1121w" sizes="(max-width: 860px) 88vw, 44vw" alt="GNOMON, çelik büküm ve ceviz üçgen, yakın plan" width="1121" height="1403" loading="lazy"></figure>
+      <figure class="df-2 belir"><img src="img/atmosfer/alan-10.jpg" srcset="img/atmosfer/alan-10-720.jpg 720w, img/atmosfer/alan-10.jpg 1086w" sizes="(max-width: 860px) 70vw, 30vw" alt="GNOMON, yuvarlak bir kaide üzerinde" width="1086" height="1448" loading="lazy"><figcaption>Paslanmaz çelik, öğle ışığı</figcaption></figure>
     </div>
   </div>
 </section>
 
 <!-- GECE: LUNATIO -->
 <section id="lunatio" class="eser" data-gok="#2B2824,#EBE2DC,21:30" data-sema="lunatio">
-  <div class="atmosfer">
-    <figure class="atm-buyuk belir"><img src="img/atmosfer/alan-15.jpg" srcset="img/atmosfer/alan-15-720.jpg 720w, img/atmosfer/alan-15.jpg 1025w" sizes="(max-width: 860px) 100vw, 56vw" alt="LUNATIO, bir oturma odasında, yanından geçen biriyle" width="1025" height="1535" loading="lazy"></figure>
-    <figure class="atm-kucuk belir"><img src="img/atmosfer/alan-14.jpg" srcset="img/atmosfer/alan-14-720.jpg 720w, img/atmosfer/alan-14.jpg 1086w" sizes="(max-width: 860px) 60vw, 30vw" alt="LUNATIO, üstten, dairesel boşluk ve fincan" width="1086" height="1448" loading="lazy"><figcaption>21:30 · Gece</figcaption></figure>
-  </div>
-  <figure class="eser-sahne belir">
-    <div class="cerceve golgeli">
-      <img src="img/lunatio-1.jpg" alt="LUNATIO, önden" width="1020" height="1080" data-gorunus="1" loading="lazy">
-      <img src="img/lunatio-2.jpg" alt="LUNATIO, yandan" width="1020" height="1080" data-gorunus="2" loading="lazy">
-      <img src="img/lunatio-3.jpg" alt="LUNATIO, çapraz açıdan" width="1020" height="1080" data-gorunus="3" loading="lazy">
+  <div class="eser-kapak">
+    <h2 class="eser-ad belir"><img src="img/yazi-lunatio.svg" alt="LUNATIO" class="svg-ink"></h2>
+    <figure class="kapak-foto belir">
+      <img src="img/atmosfer/alan-15.jpg" srcset="img/atmosfer/alan-15-720.jpg 720w, img/atmosfer/alan-15.jpg 1025w" sizes="(max-width: 860px) 88vw, 40vw" alt="LUNATIO, bir oturma odasında, yanından geçen biriyle" width="1025" height="1535" loading="lazy">
+    </figure>
+    <div class="kapak-not belir">
+      <p class="ust-etiket">03 · 21:30 · Gece</p>
+      <p class="koken">Lunatio, Ay'ın bir yeni aydan ötekine uzanan döngüsüdür.</p>
+      <svg class="sema sema-lunatio" viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="62" class="ince"/>
+        <path class="ay-evre dolu" d="M100 38 A62 62 0 0 1 100 162 A62 62 0 0 1 100 38Z"/>
+      </svg>
     </div>
-    <figcaption class="gorunusler" role="group" aria-label="Görünüş">
-      <button aria-pressed="true" data-git="1">Ön</button><button aria-pressed="false" data-git="2">Yan</button><button aria-pressed="false" data-git="3">Çapraz</button>
-    </figcaption>
-  </figure>
-  <article class="etiket belir">
-    <p class="ust-etiket">03 / 03 · Gece</p>
-    <h2 class="eser-ad"><img src="img/yazi-lunatio.svg" alt="LUNATIO" class="svg-ink"></h2>
-    <p class="koken">Lunatio, Ay'ın bir yeni aydan ötekine uzanan döngüsüdür.</p>
-    <svg class="sema sema-lunatio" viewBox="0 0 200 200" aria-hidden="true">
-      <circle cx="100" cy="100" r="62" class="ince"/>
-      <path class="ay-evre dolu" d="M100 38 A62 62 0 0 1 100 162 A62 62 0 0 1 100 38Z"/>
-    </svg>
-    <p class="metin">Birbirine geçen iki çelik plaka, ortalarında tam bir daire boşaltır. Etrafında dolaştıkça daire daralır, yarım aya döner; evreyi bakılan yer seçer.</p>
-    <dl class="olcu">
-      <div><dt>Yükseklik</dt><dd>45 cm</dd></div>
-      <div><dt>Tabla</dt><dd>Ø 50 cm</dd></div>
-      <div><dt>Boşluk</dt><dd>Ø 31 cm</dd></div>
-      <div><dt>Malzeme</dt><dd>Fırçalanmış paslanmaz çelik</dd></div>
-    </dl>
-    <a class="talep" href="https://www.instagram.com/alan.studio.tr/" target="_blank" rel="noopener">LUNATIO için yazın <span aria-hidden="true">→</span></a>
-  </article>
+  </div>
+  <div class="eser-detay">
+    <article class="detay-metin">
+      <p class="metin">Birbirine geçen iki çelik plaka, ortalarında tam bir daire boşaltır. Etrafında dolaştıkça daire daralır, yarım aya döner; evreyi bakılan yer seçer.</p>
+      <dl class="olcu">
+        <div><dt>Yükseklik</dt><dd>45 cm</dd></div>
+        <div><dt>Tabla</dt><dd>Ø 50 cm</dd></div>
+        <div><dt>Boşluk</dt><dd>Ø 31 cm</dd></div>
+        <div><dt>Malzeme</dt><dd>Paslanmaz çelik</dd></div>
+      </dl>
+      <a class="talep" href="https://www.instagram.com/alan.studio.tr/" target="_blank" rel="noopener">LUNATIO için yazın <span aria-hidden="true">→</span></a>
+    </article>
+    <div class="detay-fotolar">
+      <figure class="df-1 belir"><img src="img/atmosfer/alan-14.jpg" srcset="img/atmosfer/alan-14-720.jpg 720w, img/atmosfer/alan-14.jpg 1086w" sizes="(max-width: 860px) 88vw, 44vw" alt="LUNATIO, üstten, dairesel boşluk ve fincan" width="1086" height="1448" loading="lazy"></figure>
+      <figure class="df-2 belir"><img src="img/atmosfer/alan-18.jpg" srcset="img/atmosfer/alan-18-720.jpg 720w, img/atmosfer/alan-18.jpg 1122w" sizes="(max-width: 860px) 70vw, 30vw" alt="LUNATIO maketi, iki parmak arasında" width="1122" height="1402" loading="lazy"><figcaption>İki plaka, bir boşluk</figcaption></figure>
+    </div>
+  </div>
 </section>
 
 <!-- GECE: hakkında -->
@@ -217,11 +203,11 @@
   <p class="ust-etiket belir">Hakkında</p>
   <p class="buyuk-cumle belir">ALAN'da her parça tek bir geometrik fikirden doğar: bir açı, bir büküm, bir boşluk.</p>
   <div class="hakkinda-govde">
-  <figure class="hakkinda-foto belir"><img src="img/atmosfer/alan-16.jpg" srcset="img/atmosfer/alan-16-720.jpg 720w, img/atmosfer/alan-16.jpg 1025w" sizes="(max-width: 860px) 100vw, 38vw" alt="LUNATIO, TRIGON ve GNOMON bir satranç tahtasının üzerinde" width="1025" height="1534" loading="lazy"><figcaption>LUNATIO · TRIGON · GNOMON</figcaption></figure>
-  <div class="hakkinda-metin belir">
-    <p>Fikir sonuna kadar taşınır; parçanın karakteri, formun kendisinden gelir. Adlar gökyüzünden alınır: gezegenler arasındaki açılardan, güneşin bıraktığı gölgeden, Ay'ın evrelerinden.</p>
-    <p>Malzeme yalnızca iki tanedir. Ceviz ve paslanmaz çelik, bir yaşam alanında uzun süre kalmak için seçilir.</p>
-  </div>
+    <figure class="hakkinda-foto belir"><img src="img/atmosfer/alan-16.jpg" srcset="img/atmosfer/alan-16-720.jpg 720w, img/atmosfer/alan-16.jpg 1025w" sizes="(max-width: 860px) 100vw, 38vw" alt="LUNATIO, TRIGON ve GNOMON bir satranç tahtasının üzerinde" width="1025" height="1534" loading="lazy"><figcaption>LUNATIO · TRIGON · GNOMON</figcaption></figure>
+    <div class="hakkinda-metin belir">
+      <p>Fikir sonuna kadar taşınır; parçanın karakteri, formun kendisinden gelir. Adlar gökyüzünden alınır: gezegenler arasındaki açılardan, güneşin bıraktığı gölgeden, Ay'ın evrelerinden.</p>
+      <p>Malzeme yalnızca iki tanedir. Ceviz ve paslanmaz çelik, bir yaşam alanında uzun süre kalmak için seçilir.</p>
+    </div>
   </div>
 </section>
 
@@ -236,10 +222,10 @@
 
 <footer class="alt">
   <img src="img/logo.svg" alt="" class="svg-ink alt-logo">
-  <p>Formun karakterinden doğan yaşam parçaları.</p>
+  <p>Yaşam parçaları.</p>
   <p class="alt-kucuk">© 2026 ALAN · alanstudio.tr · Ölçüler yaklaşıktır.</p>
 </footer>
 
-<script src="site.js?v=3" defer></script>
+<script src="site.js?v=4" defer></script>
 </body>
 </html>

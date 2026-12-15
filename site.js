@@ -46,7 +46,9 @@
   var son = "";
   var girisB = document.getElementById("giris");
   var ustSerit = document.querySelector(".ust");
-  var atmKucuk = [].slice.call(document.querySelectorAll(".atm-kucuk"));
+  var acGunes = document.querySelector(".acilis-gunes"), acIsik = document.querySelector(".acilis-isik"), acSaat = document.querySelector(".acilis-saat");
+  var kayanlar = [].slice.call(document.querySelectorAll(".detay-fotolar figure"));
+  kayanlar.forEach(function (f, i) { f.dataset.hiz = [30, 90, 55][i % 3]; });
 
   function merkezler() { return bolumler.map(function (b) { var r = b.el.getBoundingClientRect(); return r.top + r.height / 2; }); }
 
@@ -102,14 +104,26 @@
     /* v2: giriş fotoğrafı ve atmosfer fotoğrafları yavaşça kayar; üst şerit fotoğrafın üstünde açık renk */
     if (girisB) {
       var gr = girisB.getBoundingClientRect();
-      if (ustSerit) ustSerit.classList.toggle("ust-foto", gr.bottom > 70);
-      if (!azHareket) kok.style.setProperty("--giris-k", Math.max(0, -gr.top * 0.18).toFixed(1) + "px");
+      var p = Math.min(1, Math.max(0, -gr.top / Math.max(1, gr.height - vh)));
+      if (azHareket) p = 1;
+      kok.style.setProperty("--p", p.toFixed(4));
+      if (ustSerit) {
+        ustSerit.classList.toggle("ust-foto", gr.bottom > 70);
+        ustSerit.classList.toggle("acilista", gr.bottom > vh * 0.5 && p < 0.55);
+      }
+      // büyük güneş: 0–0.5 arasında ufuktan 60 dereceye yükselir; saat 05:00 → 06:00
+      var g = Math.min(1, p / 0.5);
+      var ga = Math.PI * (1 - g * 0.36);
+      var gx = 500 + Math.cos(ga) * 440, gy = 500 - Math.sin(ga) * 440;
+      if (acGunes) { acGunes.setAttribute("cx", gx.toFixed(1)); acGunes.setAttribute("cy", gy.toFixed(1)); }
+      if (acIsik) { acIsik.setAttribute("cx", gx.toFixed(1)); acIsik.setAttribute("cy", gy.toFixed(1)); acIsik.setAttribute("r", (70 + g * 60).toFixed(0)); }
+      if (acSaat) { var dk = 300 + Math.round(g * 60); acSaat.textContent = "0" + Math.floor(dk / 60) + ":" + ("0" + dk % 60).slice(-2); }
     }
-    if (!azHareket) atmKucuk.forEach(function (f) {
+    if (!azHareket) kayanlar.forEach(function (f) {
       var r = f.getBoundingClientRect();
       if (r.bottom < -200 || r.top > vh + 200) return;
       var q = (r.top + r.height / 2 - vh / 2) / vh;      // -1 … 1
-      f.style.setProperty("--atm-k", (q * 60).toFixed(1) + "px");
+      f.style.setProperty("--kay", (q * f.dataset.hiz).toFixed(1) + "px");
     });
 
     /* 4. Gök şemaları: her eser kendi bölümündeki ilerlemeyle döner */
