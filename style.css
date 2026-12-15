@@ -195,7 +195,7 @@ svg.svg-ink { overflow: visible; }
 .eser-ad .svg-ink { width: 100%; height: auto; }
 .kapak-foto {
   grid-column: 2; grid-row: 2; position: relative; z-index: 2;
-  margin-top: calc(-1 * clamp(40px, 8vw, 130px));
+  margin-top: clamp(28px, 4vw, 60px);
   width: min(100%, 72svh); justify-self: start;
 }
 .kapak-foto img, .detay-fotolar img, .hakkinda-foto img {
