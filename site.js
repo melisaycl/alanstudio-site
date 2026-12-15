@@ -44,6 +44,9 @@
   var saat = document.querySelector(".gunes-saat");
   var nokta = document.querySelector(".gunes-nokta");
   var son = "";
+  var girisB = document.getElementById("giris");
+  var ustSerit = document.querySelector(".ust");
+  var atmKucuk = [].slice.call(document.querySelectorAll(".atm-kucuk"));
 
   function merkezler() { return bolumler.map(function (b) { var r = b.el.getBoundingClientRect(); return r.top + r.height / 2; }); }
 
@@ -95,6 +98,19 @@
     kok.style.setProperty("--gb", (26 + (1 - yuk) * 30).toFixed(0) + "px");
     kok.style.setProperty("--ga", (0.20 - gece * 0.12).toFixed(3));
     kok.style.setProperty("--parilti", gece.toFixed(3));
+
+    /* v2: giriş fotoğrafı ve atmosfer fotoğrafları yavaşça kayar; üst şerit fotoğrafın üstünde açık renk */
+    if (girisB) {
+      var gr = girisB.getBoundingClientRect();
+      if (ustSerit) ustSerit.classList.toggle("ust-foto", gr.bottom > 70);
+      if (!azHareket) kok.style.setProperty("--giris-k", Math.max(0, -gr.top * 0.18).toFixed(1) + "px");
+    }
+    if (!azHareket) atmKucuk.forEach(function (f) {
+      var r = f.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) return;
+      var q = (r.top + r.height / 2 - vh / 2) / vh;      // -1 … 1
+      f.style.setProperty("--atm-k", (q * 60).toFixed(1) + "px");
+    });
 
     /* 4. Gök şemaları: her eser kendi bölümündeki ilerlemeyle döner */
     semalar.forEach(function (sm) {
