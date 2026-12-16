@@ -334,5 +334,5 @@ svg.svg-ink { overflow: visible; }
 
 /* v3.1: gök şemaları sabit metin sütununda; 120° yazısı çizgilerle döner ama dik kalır */
 .detay-metin .sema { margin: 0 0 34px -10px; }
-.aci-yazi { transform-box: fill-box; transform-origin: center; transform: rotate(calc(-1 * var(--don, 0deg))); }
+/* 120° yazısının dik kalması site.js içinde SVG transform ile yapılır (telefonlarda da aynı çalışır) */
 .kapak-not .koken { margin-bottom: 0; }

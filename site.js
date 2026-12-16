@@ -160,7 +160,15 @@
   var semalar = [];
   var tri = document.querySelector('[data-sema="trigon"]');
   if (tri) semalar.push({ bolum: tri, ciz: function (q) {
-    var g = tri.querySelector(".sema-trigon"); if (g) g.style.setProperty("--don", (-40 + q * 80).toFixed(1) + "deg");
+    var don = -40 + q * 80;
+    var g = tri.querySelector(".sema-trigon"); if (g) g.style.setProperty("--don", don.toFixed(1) + "deg");
+    // 120° yazısı çizgilerle birlikte döner ama kendi merkezinde ters dönerek dik kalır
+    var y = tri.querySelector(".aci-yazi");
+    if (y) {
+      if (!y._merkez) { try { var k = y.getBBox(); if (k.width) y._merkez = [k.x + k.width / 2, k.y + k.height / 2]; } catch (e) {} }
+      var mz = y._merkez || [146, 86];
+      y.setAttribute("transform", "rotate(" + (-don).toFixed(1) + " " + mz[0].toFixed(1) + " " + mz[1].toFixed(1) + ")");
+    }
   } });
   var gno = document.querySelector('[data-sema="gnomon"]');
   if (gno) semalar.push({ bolum: gno, ciz: function (q) {
