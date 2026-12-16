@@ -127,9 +127,12 @@
     });
 
     /* 4. Gök şemaları: her eser kendi bölümündeki ilerlemeyle döner */
+    // döngü, şema ekranın alt kısmından (%92) üst kısmına (%22) gelene kadar baştan sona tamamlanır
     semalar.forEach(function (sm) {
-      var r = sm.bolum.getBoundingClientRect();
-      var q = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+      var el = sm.bolum.querySelector(".sema") || sm.bolum;
+      var r = el.getBoundingClientRect();
+      var orta = r.top + r.height / 2;
+      var q = Math.min(1, Math.max(0, (vh * 0.92 - orta) / (vh * 0.70)));
       sm.ciz(q);
     });
   }
