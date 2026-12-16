@@ -127,13 +127,23 @@
     });
 
     /* 4. Gök şemaları: her eser kendi bölümündeki ilerlemeyle döner */
-    // döngü, şema ekranın alt kısmından (%92) üst kısmına (%22) gelene kadar baştan sona tamamlanır
+    // Şema, ekranda sabit duran metin sütunundadır. Döngü, ürünün detay bölümü boyunca yavaşça bir kez tamamlanır:
+    // bölüm ekranın %85'ine girdiğinde başlar, sütunun sabitliği bittiğinde (bölümün sonu) biter.
+    // Telefonda sütun sabit değil; orada döngü şemanın ekrandan geçişine yayılır.
+    var genis = window.innerWidth > 860;
     semalar.forEach(function (sm) {
-      var el = sm.bolum.querySelector(".sema") || sm.bolum;
-      var r = el.getBoundingClientRect();
-      var orta = r.top + r.height / 2;
-      var q = Math.min(1, Math.max(0, (vh * 0.92 - orta) / (vh * 0.70)));
-      sm.ciz(q);
+      var q;
+      var detay = sm.bolum.querySelector(".eser-detay");
+      var metin = sm.bolum.querySelector(".detay-metin");
+      if (genis && detay && metin) {
+        var d = detay.getBoundingClientRect(), m = metin.getBoundingClientRect();
+        var bas = vh * 0.85, yol = Math.max(1, d.height - m.height + (bas - vh * 0.22));
+        q = (bas - d.top) / yol;
+      } else {
+        var r = (sm.bolum.querySelector(".sema") || sm.bolum).getBoundingClientRect();
+        q = (vh * 0.95 - (r.top + r.height / 2)) / (vh * 0.85);
+      }
+      sm.ciz(Math.min(1, Math.max(0, q)));
     });
   }
 
