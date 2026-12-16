@@ -135,7 +135,16 @@
       var q;
       var detay = sm.bolum.querySelector(".eser-detay");
       var metin = sm.bolum.querySelector(".detay-metin");
-      if (genis && detay && metin) {
+      var semaEl = sm.bolum.querySelector(".sema");
+      if (genis && detay && metin && semaEl && sm.bolum.id === "lunatio") {
+        // LUNATIO: döngü, Ay'ın ekranda göründüğü bütün kaydırma yoluna yayılır (yavaş, tek tur):
+        // Ay ekranın altından girdiğinde başlar, ekranın üstünden çıkarken biter.
+        var d0 = detay.getBoundingClientRect(), m0 = metin.getBoundingClientRect(), s0 = semaEl.getBoundingClientRect();
+        var dy = d0.top + window.scrollY, ofs = s0.top - m0.top;
+        var y0 = dy + ofs - vh;
+        var y1 = dy + d0.height - m0.height + ofs + s0.height / 2 - vh * 0.1;
+        q = (window.scrollY - y0) / Math.max(1, y1 - y0);
+      } else if (genis && detay && metin) {
         var d = detay.getBoundingClientRect(), m = metin.getBoundingClientRect();
         var bas = vh * 0.85, yol = Math.max(1, d.height - m.height + (bas - vh * 0.22));
         q = (bas - d.top) / yol;
@@ -184,23 +193,6 @@
   window.addEventListener("scroll", istek, { passive: true });
   window.addEventListener("resize", istek);
 
-  /* LUNATIO: Ay döngüsü yarı hızda. Fotoğraf sütununun altına boşluk eklenir; yazı sütunu
-     ekranda iki kat uzun süre sabit kalır, döngü bu iki kat uzun yola yayılır. */
-  var YAVAS = 2;
-  function uzat() {
-    var d = document.querySelector("#lunatio .eser-detay"), m = d && d.querySelector(".detay-metin"),
-        f = d && d.querySelector(".detay-fotolar");
-    if (!d || !m || !f) return;
-    f.style.marginBottom = "";
-    if (window.innerWidth <= 860) return;
-    var vh = window.innerHeight;
-    var yol = d.getBoundingClientRect().height - m.getBoundingClientRect().height + vh * 0.63;
-    f.style.marginBottom = Math.round(yol * (YAVAS - 1)) + "px";
-    istek();
-  }
-  window.addEventListener("load", uzat);
-  window.addEventListener("resize", uzat);
-  uzat();
   ciz();
 
   /* 5. Belirme */
