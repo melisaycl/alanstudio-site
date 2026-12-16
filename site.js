@@ -183,6 +183,24 @@
   function istek() { if (!bekliyor) { bekliyor = true; requestAnimationFrame(function () { bekliyor = false; ciz(); }); } }
   window.addEventListener("scroll", istek, { passive: true });
   window.addEventListener("resize", istek);
+
+  /* LUNATIO: Ay döngüsü yarı hızda. Fotoğraf sütununun altına boşluk eklenir; yazı sütunu
+     ekranda iki kat uzun süre sabit kalır, döngü bu iki kat uzun yola yayılır. */
+  var YAVAS = 2;
+  function uzat() {
+    var d = document.querySelector("#lunatio .eser-detay"), m = d && d.querySelector(".detay-metin"),
+        f = d && d.querySelector(".detay-fotolar");
+    if (!d || !m || !f) return;
+    f.style.marginBottom = "";
+    if (window.innerWidth <= 860) return;
+    var vh = window.innerHeight;
+    var yol = d.getBoundingClientRect().height - m.getBoundingClientRect().height + vh * 0.63;
+    f.style.marginBottom = Math.round(yol * (YAVAS - 1)) + "px";
+    istek();
+  }
+  window.addEventListener("load", uzat);
+  window.addEventListener("resize", uzat);
+  uzat();
   ciz();
 
   /* 5. Belirme */
