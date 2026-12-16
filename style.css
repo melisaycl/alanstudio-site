@@ -141,7 +141,7 @@ svg.svg-ink { overflow: visible; }
 }
 .acilis-alt {
   position: absolute; left: var(--kenar); right: var(--kenar); bottom: 32px;
-  display: flex; justify-content: space-between; align-items: end; gap: 20px;
+  display: flex; justify-content: flex-end; align-items: end; gap: 20px;
   font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: rgba(247, 245, 242, .78);
 }
 .kaydir { display: flex; align-items: center; gap: 14px; }
