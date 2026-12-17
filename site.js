@@ -143,7 +143,8 @@
         var dy = d0.top + window.scrollY, ofs = s0.top - m0.top;
         var y0 = dy + ofs - vh;
         var y1 = dy + d0.height - m0.height + ofs + s0.height / 2 - vh * 0.1;
-        q = (window.scrollY - y0) / Math.max(1, y1 - y0);
+        // onaylanan hız (16.12.2026): döngü en az 1,45 ekran boyu kaydırmaya yayılır
+        q = (window.scrollY - y0) / Math.max(vh * 1.45, y1 - y0);
       } else if (genis && detay && metin) {
         var d = detay.getBoundingClientRect(), m = metin.getBoundingClientRect();
         var bas = vh * 0.85, yol = Math.max(1, d.height - m.height + (bas - vh * 0.22));

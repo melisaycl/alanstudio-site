@@ -340,3 +340,8 @@ svg.svg-ink { overflow: visible; }
 /* Stüdyo görselleri (şeffaf, kaide üzerinde): kart gölgesi yok, ürün doğrudan zeminde durur */
 .urun-sahne img { box-shadow: none !important; }
 .plan-onizleme { filter: drop-shadow(0 18px 30px rgba(30, 26, 22, .10)); }
+
+/* Hakkında: fotoğraf kaldırıldı (17.12.2026); metin sağ sütunda tek başına durur */
+.hakkinda-govde { grid-template-columns: 5fr 7fr; }
+.hakkinda-metin { grid-column: 2; }
+@media (max-width: 860px) { .hakkinda-govde { grid-template-columns: 1fr; } .hakkinda-metin { grid-column: 1; } }
