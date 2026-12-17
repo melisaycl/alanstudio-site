@@ -336,3 +336,7 @@ svg.svg-ink { overflow: visible; }
 .detay-metin .sema { margin: 0 0 34px -10px; }
 /* 120° yazısının dik kalması site.js içinde SVG transform ile yapılır (telefonlarda da aynı çalışır) */
 .kapak-not .koken { margin-bottom: 0; }
+
+/* Stüdyo görselleri (şeffaf, kaide üzerinde): kart gölgesi yok, ürün doğrudan zeminde durur */
+.urun-sahne img { box-shadow: none !important; }
+.plan-onizleme { filter: drop-shadow(0 18px 30px rgba(30, 26, 22, .10)); }
